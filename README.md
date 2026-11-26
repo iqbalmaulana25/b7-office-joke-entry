@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> Our fifteen-minute standup ran long, so we booked a two-hour meeting to figure out why our standups always run long.
+> Our fifteen-minute standup ran long, so we booked a two-hour meeting to figure out why our standups never end on time.

@@ -9,7 +9,7 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 // and the turn lands on the recursion — the fix for a long standup is an
 // even longer meeting about standups.
 const line =
-  "Our fifteen-minute standup ran long, so we booked a two-hour meeting to figure out why our standups always run long.";
+  "Our fifteen-minute standup ran long, so we booked a two-hour meeting to figure out why our standups never end on time.";
 
 // Gate guard: the scorer only accepts a single line of 1..200 characters
 // (counted with the trailing newline this program writes).
