@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 
 const line =
-  "The printer only jams when the document matters, which is why IT keeps a framed photo of it captioned 'job security'.";
+  "Our standup lasts fifteen minutes, but the meeting to discuss why it ran long has been going for two hours.";
 
 // Gate guard: the scorer only accepts a single line of 1..200 characters
 // (counted with the trailing newline this program writes).
